@@ -63,7 +63,7 @@ Creating a backup lets you restore your Switch if you accidentally "brick it" or
 3. Click the first option: `eMMC BOOT0 & BOOT1`
 4. Let it check for available space. Wait until it's finished and verified. Click "Close" on the top right
 5. Click on the second option: `eMMC RAW GPP`
-6. Let it check for available free space. This backup will take a long time. See the note for a (32 GB SD card)[https://github.com/mapnerd-crossing/acnh/wiki/Installing-Custom-Firmware#notes-about-32-gb-sd-cards] below.
+6. Let it check for available free space. This backup will take a long time. See the note for a [32 GB SD card](https://github.com/mapnerd-crossing/acnh/wiki/Installing-Custom-Firmware#notes-about-32-gb-sd-cards) below.
 
 ## Making system keys
 We will be generating keys from your SysNAND. These will help you access your Switch if something goes wrong. They are used in conjunction with the system backup.
