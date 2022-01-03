@@ -6,7 +6,7 @@ After installing CFW, you can start using modding tools from your PC or Android.
 ## Mobile Spawner
 ## NHSE
 ## Sysbot/Orderbot
-An ACNH Sysbot is a bot used to automate orders and manage Dodo codes. This Wiki will also create a bot in Discord.
+An ACNH Sysbot is a bot used to automate orders. This Wiki will also create a bot in Discord.
 
 ### Create a bot in Discord
 1. Sign into your Discord account on your PC
@@ -45,10 +45,45 @@ An ACNH Sysbot is a bot used to automate orders and manage Dodo codes. This Wiki
 **Note**: You will need admin permissions to invite a bot to your server
 1. Go to the Discord Developer Portal and go to the `OAuth2` page on the left
 2. Under `SCOPES`, check on the `bot` option
-3. Under `BOT PERMISSIONS`, check on the `Send Messages`, `Manage Messages, `Embed Links`, `Attach Files`, and `Read Message History` options.
+3. Under `BOT PERMISSIONS`, check on the `Send Messages`, `Manage Messages`, `Embed Links`, `Attach Files`, and `Read Message History` options.
 4. Under `SCOPES`, click the `Copy` button to copy the Discord URL
 5. Paste that URL into a web browser
 6. Follow the prompt when it appears, selecting a server and clicking "Okay"
 
 ### Re-run the Console app to make sure the bot was configured correctly
 1. Repeat [step 3](https://github.com/mapnerd-crossing/acnh/wiki/Modding-Tools#download-acnhsysbot-and-create-config-files). This time, check that the program can connect to your Switch successfully
+
+## Orderbot for hosting Treasure Islands
+### Download and configure Sysbot.ACNHOrders 
+1. Download the latest release of `Sysbot.ACNHOrders` by clicking the button here: [SysBotOrders](https://berichan.github.io/GetNHSE/?SysBotOrders)
+2. Unzip the folder
+3. If you have been given a `config.json` or `Anchors.bin` file already, copy and paste them into this folder.
+4. To generate an empty `config.json` file, double-click the `SysBot.ACNHOrders` exe to run the bot.
+5. To set anchors, follow the steps here: [Setting anchor points](https://github.com/mapnerd-crossing/acnh/wiki/Modding-Tools#download-acnhsysbot-and-create-config-files)
+
+### Using Orderbot for Dodo code auto-fetching
+In order to use the Orderbot for fetching new Dodo codes automatically, there are a few requirements:
+1. The character cannot have any nook mile tickets in their inventory
+2. All "legal eagle" dialogs for flying and accepting visitors must be agreed to before running the bot
+3. The character must be linked to a working NSO account
+
+### Setting anchor points
+Anchor points are stored in the `Anchors.bin` file. Anchors tell the bot where your character should stand for certain events.
+* Anchor 0: Where your character exists their house after the morning announcement
+* Anchor 1: Where your character should stand as visitors arrive and leave
+* Anchor 2: Where your character stands to enter the airport (so you will be staring at the airport entrance on your dock, do not enter the airport yet)
+* Anchor 3: Where your character stands to talk to Orville and get a Dodo code
+* Anchor 4: Where your character stands to exit the airport (so you will be staring at the airport exit from inside the airport, do not exit the airport yet)
+
+1. Double-click the `config.json` file in your `Sysbot.ACNHOrders` folder on your PC to open it in your default Text Document reader
+2. Under the `DodoModeConfig` section in the `config.json` file, change the `LimitedDodoRestoreOnlyMode` option to `false`. The `LimitedDodoRestoreOnlyMode` option tells the bot whether or not to automatically get a new Dodo code when you start. Usually, the option will be set to `true`. To set anchors manually, it must be set to `false`.
+3. Save and close the `config.json` file
+4. Open Animal Crossing on your Switch. Let the morning announcement run. When your character exits their house, do not move them. Do not touch the joycons at all.
+5. Double-click the `SysBot.ACNHOrders` exe to run the bot from your PC
+6. In your bot's Mission Control channel on Discord, type `$setanchor 0` and send the message
+7. Repeat these steps for each anchor point. Move your character to the designated spot described above before type `$setanchor` + the anchor number in the Mission Control channel on Discord
+8. Close the `SysBot.ACNHOrders` exe on your PC
+9. Repeat steps 1-3 above, changing the option back to `true`
+10. Repeat step 5 above. If you have configured everything correctly, the `SysBot.ACNHOrders` exe dialog should show a success message and your character should automatically head to the airport for a Dodo code. 
+
+You do not need to touch your Switch again. If your island crashes, the bot will restart itself using the anchors you set. If you have automd enabled through Mission Control, a DM will be sent to all active players in your queue when the Dodo code updates. Otherwise, you will manually have to send the code yourself.
