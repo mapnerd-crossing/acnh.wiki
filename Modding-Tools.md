@@ -51,3 +51,4 @@ An ACNH Sysbot is a bot used to automate orders and manage Dodo codes. This Wiki
 6. Follow the prompt when it appears, selecting a server and clicking "Okay"
 
 ### Re-run the Console app to make sure the bot was configured correctly
+1. Repeat [step 3](https://github.com/mapnerd-crossing/acnh/wiki/Modding-Tools#download-acnhsysbot-and-create-config-files). This time, check that the program can connect to your Switch successfully
