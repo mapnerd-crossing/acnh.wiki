@@ -29,7 +29,7 @@ For a video tutorial, please see [How to Install Custom Firmware on Switch For A
 
 **Sys-botbase**: The files used to communicate between your Switch and PC modding tools like Poker, Mobile Spawner, and Orderbot. Download the most recent `sys-botbase.zip` here: [Sys-botbase](https://github.com/olliz0r/sys-botbase/releases)
 
-**ldn**: The files used in conjunction with sys-botbase. Download the most recent `ldm_mitm.zip` here: [ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases)
+**ldm**: The files used in conjunction with sys-botbase. Download the most recent `ldm_mitm.zip` here: [ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases)
 
 For a complete set of files, download and unzip this [folder](https://drive.google.com/file/d/1BOQj2JiRagG1pCpHN9EsuWc37AKGge5x/view?usp=sharing). Drag the contents into your SD card root.
 
