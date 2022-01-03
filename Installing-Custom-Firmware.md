@@ -55,7 +55,7 @@ You have now installed CFW on your Switch. This includes a new OS: Atmosphere. A
 
 Your Switch should launch in a black and blue menu that says "hekate" on the top left part of the screen. You can detach your Switch from your computer. If prompted to set the date and time, set it. This time does not affect your Switch's date and time, set through the Settings menu. 
 
-## Making a System Backup
+## Making a system backup
 Creating a backup lets you restore your Switch if you accidentally "brick it" or render your Switch unusable.
 
 1. From the Hekate main menu > click the Tools button on the top
@@ -65,7 +65,7 @@ Creating a backup lets you restore your Switch if you accidentally "brick it" or
 5. Click on the second option: `eMMC RAW GPP`
 6. Let it check for available free space. This backup will take a long time. See the note for a (32 GB SD card)[https://github.com/mapnerd-crossing/acnh/wiki/Installing-Custom-Firmware#notes-about-32-gb-sd-cards] below.
 
-## Making System Keys
+## Making system keys
 We will be generating keys from your SysNAND. These will help you access your Switch if something goes wrong. They are used in conjunction with the system backup.
 
 1. Go to the Hekate main screen and click the Payloads option
@@ -74,7 +74,7 @@ We will be generating keys from your SysNAND. These will help you access your Sw
 4. Let the lockpick complete. Press any button to return to the Lockpick main menu
 5. Click Power Off
 
-## Put Your Backups on Your PC
+## Put your backups on your PC
 We will completely move over the backup files and keys we created above onto your PC. Keep these files in a safe place that will not be deleted. We will remove them from your SD card when we're done.
 
 1. Power off your Switch and insert your SD card into your PC
