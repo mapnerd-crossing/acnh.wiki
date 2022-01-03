@@ -10,6 +10,7 @@ The first step to modding your Switch is to install custom firmware. Details and
 
 ## Download RCM files
 **TegraRcmGUI**: This is a GUI ("goo-ee"--graphical user interface) we will use to launch your Switch in RCM. Download the most recent zip folder here: [TegraRcmGUI](https://github.com/eliboa/TegraRcmGUI/releases)
+
 **TegraExplorer.bin**: Download the most recent file here: [TegraExplorer.bin](https://github.com/suchmememanyskill/TegraExplorer/releases)
 
 ## Formatting your SD card 
@@ -19,7 +20,7 @@ Your SD card needs to be formatted to FAT32. FAT32 is an older formatting versio
 2. Open the `TegraRcmGUI` exe. It looks like black Nintendo joycons
 3. Install the most recent driver by going to Settings tab > Install Driver. Click "yes" and click through the Configuration dialogs
 4. Go to the Payload tab > click the Browse Folder icon > navigate to the `TegraExplorer.bin` file and click OK.
-5. Enter [RCM](https://github.com/mapnerd-crossing/acnh/wiki/Getting-Started#entering-recoverymode-rcm)) and click "Inject Payload". You can unplug your Switch from your computer if you would like.
+5. Enter [RCM](https://github.com/mapnerd-crossing/acnh/wiki/Getting-Started#entering-recoverymode-rcm) and click "Inject Payload". You can unplug your Switch from your computer if you would like.
 6. You will see the `TegraExplorer` options on your Switch screen. Use the Volume buttons to navigate to Tools > Partition the Sd
 7. Click the Power button to select this option
 8. Navigate to "Only FAT32" and click the Power button
