@@ -1,0 +1,2 @@
+## Terminology
+* **Payload**: Binary files that are sent to your Switch while in ReCoveryMode (RCM). These files tell your Switch to launch in CFW before the official Switch Operating System ("OS") launches.
