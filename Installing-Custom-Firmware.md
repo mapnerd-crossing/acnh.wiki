@@ -34,7 +34,7 @@ For a video tutorial, please see [How to Install Custom Firmware on Switch For A
 For a complete set of files, download and unzip this [folder](https://drive.google.com/file/d/1BOQj2JiRagG1pCpHN9EsuWc37AKGge5x/view?usp=sharing). Drag the contents into the SD card root.
 
 ## Preparing your SD card
-1. Insert your SD card into your PC
+1. Insert your SD card into your PC. If you are ever prompted to reformat your SD card when you do this, always click "no".
 2. Unzip the Atmosphere zip folder. Drag those contents into your SD card root
 3. Copy the `bootloader` folder from the Hekate zip into your SD card root
 4. Copy the `bootloader` folder from the bootlogos zip into your SD card root (Click "yes" or "ok" to merge bootloader folders, if asked)
@@ -45,3 +45,12 @@ For a complete set of files, download and unzip this [folder](https://drive.goog
 9. Copy the `jksv.nro`, `ftpd.nro`, `NX-shell.nro`, and `NXThemesInstaller.nro` files into the `/switch` folder on your SD card
 10. Copy the `sys-botbase` and `ldn_mitm` files into your SD card root
 11. Re-insert your SD card back into your Switch
+
+## Starting your Switch in Atmosphere OS
+You have now installed CFW on your Switch. This includes a new OS: Atmosphere. Any time you turn your Switch off, you will need to repeat these steps to start your Switch using the Atmosphere OS, instead of Horizons OS (also known as "Stock")
+
+1. Enter [RCM](https://github.com/mapnerd-crossing/acnh/wiki/Getting-Started#entering-recoverymode-rcm)
+2. In `TegraRcmGUI`, click the Browse Folder icon > navigate to the `hekate_ctcaer_xxxx.bin` file from the `Hekate` zip folder and click OK.
+3. Click "Inject Payload"
+
+Your Switch should launch in a black and blue menu that says "hekate" on the top left part of the screen. If prompted to set the date and time, set it. This time does not affect your Switch's date and time, set through the Settings menu.
