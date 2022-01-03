@@ -87,3 +87,10 @@ Anchor points are stored in the `Anchors.bin` file. Anchors tell the bot where y
 10. Repeat step 5 above. If you have configured everything correctly, the `SysBot.ACNHOrders` exe dialog should show a success message and your character should automatically head to the airport for a Dodo code. 
 
 You do not need to touch your Switch again. If your island crashes, the bot will restart itself using the anchors you set. If you have automd enabled through Mission Control, a DM will be sent to all active players in your queue when the Dodo code updates. Otherwise, you will manually have to send the code yourself.
+
+### Full workflow for using Orderbot with Treasure Islands
+1. Restore a clean copy of the Treasure Island map in JKSV
+2. Opening Animal Crossing and go through the morning announcement
+3. Open Mobile Spawner and connect to your Switch
+4. Freeze the map using Mobile Spawner
+5. Open Sysbot.ACNHOrders, the bot will start the process of getting a Dodo code
