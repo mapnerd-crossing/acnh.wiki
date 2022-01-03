@@ -27,7 +27,11 @@ For a video tutorial, please see [How to Install Custom Firmware on Switch For A
 
 **HB AppStore**: This is the customized menu that will replace your eShop. Download the `appstore.nro` here: [HB Appstore](https://github.com/fortheusers/hb-appstore/releases)
 
-For a complete set of files, download and unzip this [folder](https://drive.google.com/file/d/1KOBRl6U6AK4T1SmOA-JLNVe5P-qQDwXx/view?usp=sharing). Drag the contents into the SD card root.
+**Sys-botbase**: The files used to communicate between your Switch and PC modding tools like Poker, Mobile Spawner, and Orderbot. Download the most recent `sys-botbase.zip` here: [Sys-botbase](https://github.com/olliz0r/sys-botbase/releases)
+
+**ldn**: The files used in conjunction with sys-botbase. Download the most recent `ldm_mitm.zip` here: [ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases)
+
+For a complete set of files, download and unzip this [folder](https://drive.google.com/file/d/1BOQj2JiRagG1pCpHN9EsuWc37AKGge5x/view?usp=sharing). Drag the contents into the SD card root.
 
 ## Preparing your SD card
 1. Insert your SD card into your PC
@@ -39,4 +43,5 @@ For a complete set of files, download and unzip this [folder](https://drive.goog
 7. Create a folder named `appstore` inside your `/switch` folder on your SD card
 8. Copy the `appstore.nro` file into the new `appstore` folder from step 7
 9. Copy the `jksv.nro`, `ftpd.nro`, `NX-shell.nro`, and `NXThemesInstaller.nro` files into the `/switch` folder on your SD card
-10. Re-insert your SD card back into your Switch
+10. Copy the `sys-botbase` and `ldn_mitm` files into your SD card root
+11. Re-insert your SD card back into your Switch
