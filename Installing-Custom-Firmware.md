@@ -9,7 +9,7 @@ For a video tutorial, please see [How to Install Custom Firmware on Switch For A
 ## Download CFW files
 **Hekate**: This is known as the "bootloader", which means it's what we use to launch the Switch into custom firmware mode. Download the most recent zip folder here: [Hekate](https://github.com/CTCaer/Hekate/releases/)
 
-**Hekate .ini**: Configuration file for Hekate. Download the file here: [Hekate ini](https://nh-server.github.io/switch-guide/files/sys/hekate_ipl.ini) 
+**Hekate.ini**: Configuration file for Hekate. Download the file here: [Hekate ini](https://nh-server.github.io/switch-guide/files/sys/hekate_ipl.ini) 
 
 **Bootlogos zip**: Download the zip folder here: [bootlogos](https://nh-server.github.io/switch-guide/files/bootlogos.zip)
 
