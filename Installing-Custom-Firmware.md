@@ -53,4 +53,25 @@ You have now installed CFW on your Switch. This includes a new OS: Atmosphere. A
 2. In `TegraRcmGUI`, click the Browse Folder icon > navigate to the `hekate_ctcaer_xxxx.bin` file from the `Hekate` zip folder and click OK.
 3. Click "Inject Payload"
 
-Your Switch should launch in a black and blue menu that says "hekate" on the top left part of the screen. If prompted to set the date and time, set it. This time does not affect your Switch's date and time, set through the Settings menu.
+Your Switch should launch in a black and blue menu that says "hekate" on the top left part of the screen. You can detach your Switch from your computer. If prompted to set the date and time, set it. This time does not affect your Switch's date and time, set through the Settings menu. 
+
+## Make a system backup
+Creating a backup lets you restore your Switch if you accidentally "brick it" or render your Switch unusable.
+
+1. From the Hekate main menu > click the Tools button on the top
+2. Click the `Backup eMMC` option
+3. Click the first option: `eMMC BOOT0 & BOOT1`
+4. Let it check for available space. Wait until it's finished and verified. Click "Close" on the top right
+5. Click on the second option: `eMMC RAW GPP`
+6. Let it check for available free space. This backup will take a long time. See the note for a 32 gb SD card below.
+
+## Notes about 32 GB SD cards
+It is suggested to purchase a 64 GB SD card, but it is not required. When creating your system backup on a 32 GB SD card, follow the steps above in addition to the ones below.
+
+A 32 GB SD card backup will be done in a batch of folders. Every time the SD card runs out of space, you will need to move the backup folders to your PC and off of the card.
+
+After step 6, hekate will tell you you're out of space. Follow these steps:
+1. Turn off your Switch and insert your SD card into your PC
+2. Copy the `backup` folder from your Switch onto your PC. Delete it from your SD card when you're done.
+3. Reinsert the SD card into your Switch and restart your Switch in Atmosphere OS. (RCM > Inject hekate)
+4. Repeat step 5 above. You will need to do this until hekate tells you the backup is done.
