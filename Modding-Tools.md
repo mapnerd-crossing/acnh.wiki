@@ -5,7 +5,7 @@ After installing CFW, you can start using modding tools from your PC or Android.
 ## Poker
 ## Mobile Spawner
 ## NHSE
-## Sysbot/Orderbot
+## Sysbot
 An ACNH Sysbot is a bot used to automate orders. This Wiki will also create a bot in Discord.
 
 ### Create a bot in Discord
@@ -61,7 +61,7 @@ An ACNH Sysbot is a bot used to automate orders. This Wiki will also create a bo
 4. To generate an empty `config.json` file, double-click the `SysBot.ACNHOrders` exe to run the bot.
 5. To set anchors, follow the steps here: [Setting anchor points](https://github.com/mapnerd-crossing/acnh/wiki/Modding-Tools#download-acnhsysbot-and-create-config-files)
 
-### Using Orderbot for Dodo code auto-fetching
+## Orderbot
 In order to use the Orderbot for fetching new Dodo codes automatically, there are a few requirements:
 1. The character cannot have any nook mile tickets in their inventory
 2. All "legal eagle" dialogs for flying and accepting visitors must be agreed to before running the bot
@@ -94,3 +94,4 @@ You do not need to touch your Switch again. If your island crashes, the bot will
 3. Open Mobile Spawner and connect to your Switch
 4. Freeze the map using Mobile Spawner
 5. Open Sysbot.ACNHOrders, the bot will start the process of getting a Dodo code
+**Note**: Always close and reopen Animal Crossing in between islands, this will disconnect your Switch from Mobile Spawner and unfreeze your map. Closing Mobile Spawner will not unfreeze your map.
