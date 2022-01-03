@@ -31,9 +31,9 @@ Your SD card needs to be formatted to FAT32. FAT32 is an older formatting versio
 RCM is a mode for your Switch that lets Nintendo technical support repair software failures. We use it to launch your Switch into Atmosphere OS.
 
 To enter RCM:
-1. Connect your Switch to your PC using the USB cable
-2. Open `TegraRcmGUI`. The bottom portion of the dialog should be red and say "NO RCM"
-3. Make sure your Switch is turned off
+1. Turn off your Switch.
+2. Connect your Switch to your PC using the USB cable
+3. Open the `TegraRcmGUI` exe. The bottom portion of the dialog should be red and say "NO RCM"
 4. Remove your right joycon
 5. Slide your jig into the right joycon rail, the pins should be facing out and down. It will click in place.
 6. Press and hold down the Volume Up button on your Switch for 5 seconds. Do not let go of the button.
