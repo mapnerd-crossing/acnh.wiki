@@ -23,7 +23,7 @@ For a video tutorial, please see [How to Install Custom Firmware on Switch For A
 
 **NXThemesInstaller**: For your Switch's new home menu. Download the latest `NXThemesInstaller.nro` here: [NXThemes](https://github.com/exelix11/SwitchThemeInjector/releases)
 
-**NXShell**: More user interface stuff. Download latest `NX-Shell.nro` here: [NXShell](https://github.com/joel16/NX-Shell/releases)
+**NXShell**: A file explorer for your Switch. Download latest `NX-Shell.nro` here: [NXShell](https://github.com/joel16/NX-Shell/releases)
 
 **HB AppStore**: This is the customized menu that will replace your eShop. Download the `appstore.nro` here: [HB Appstore](https://github.com/fortheusers/hb-appstore/releases)
 
@@ -32,4 +32,11 @@ For a complete set of files, download and unzip this [folder](https://drive.goog
 ## Preparing your SD card
 1. Insert your SD card into your PC
 2. Unzip the Atmosphere zip folder. Drag those contents into your SD card root
-3. Copy the `bootloader1 folder from the Hekate bin into your SD card root
+3. Copy the `bootloader` folder from the Hekate zip into your SD card root
+4. Copy the `bootloader` folder from the bootlogos zip into your SD card root (Click "yes" or "ok" to merge bootloader folders, if asked)
+5. Copy the `hekate_ipl.ini" file to the `bootloader` folder on your SD card
+6. Copy the `LockPick_RCM.bin` to the `/bootloader/payloads` folder on your SD card
+7. Create a folder named `appstore` inside your `/switch` folder on your SD card
+8. Copy the `appstore.nro` file into the new `appstore` folder from step 7
+9. Copy the `jksv.nro`, `ftpd.nro`, `NX-shell.nro`, and `NXThemesInstaller.nro` files into the `/switch` folder on your SD card
+10. Re-insert your SD card back into your Switch
