@@ -94,4 +94,4 @@ You do not need to touch your Switch again. If your island crashes, the bot will
 3. Open Mobile Spawner and connect to your Switch
 4. Freeze the map using Mobile Spawner
 5. Open Sysbot.ACNHOrders, the bot will start the process of getting a Dodo code
-**Note**: Always close and reopen Animal Crossing in between islands, this will disconnect your Switch from Mobile Spawner and unfreeze your map. Closing Mobile Spawner will not unfreeze your map.
+**Note**: Always restart your Switch in between islands, this will disconnect your Switch from Mobile Spawner and unfreeze your map. Closing Mobile Spawner will not unfreeze your map. You can also "Unfreeze" from MS.
